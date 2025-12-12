@@ -1,0 +1,47 @@
+name: market_place_15
+description: Flutter frontend for Node.js + MySQL marketplace backend
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Routing
+  go_router: ^13.0.0
+
+  # Networking
+  dio: ^5.4.0
+
+  # Storage
+  flutter_secure_storage: ^9.0.0
+
+  # Payments
+  flutter_stripe: ^10.1.1
+  razorpay_flutter: ^1.4.0
+
+  # Utilities
+  intl: ^0.19.0
+  equatable: ^2.0.5
+
+  # UI
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+
+  matcher: any
+flutter:
+  uses-material-design: true
