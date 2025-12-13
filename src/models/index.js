@@ -1,15 +1,16 @@
 const { Sequelize } = require('sequelize');
-const config = require('../config/database');
+require('dotenv').config();
 
 const env = process.env.NODE_ENV || 'development';
-const dbConfig = config[env];
+const config = require('../config/config')[env];
 
 const sequelize = new Sequelize(
-  dbConfig.database,
-  dbConfig.username,
-  dbConfig.password,
-  dbConfig
+  config.database,
+  config.username,
+  config.password,
+  config
 );
+
 
 const User = require('./User')(sequelize, Sequelize.DataTypes);
 const Seller = require('./Seller')(sequelize, Sequelize.DataTypes);

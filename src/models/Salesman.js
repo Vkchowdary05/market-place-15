@@ -27,6 +27,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.STRING,
       allowNull: true
     }
+  }, {
+    tableName: 'Salesman',
+    freezeTableName: true
   });
   
   return Salesman;

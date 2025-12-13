@@ -41,6 +41,9 @@ module.exports = (sequelize, DataTypes) => {
       ),
       defaultValue: COMPLAINT_STATUS.OPEN
     }
+  }, {
+    tableName: 'Complaint',
+    freezeTableName: true
   });
   
   return Complaint;

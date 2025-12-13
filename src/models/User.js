@@ -33,9 +33,10 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.BOOLEAN,
       defaultValue: true
     }
-  }, {
-    hooks: {
-      beforeCreate: async (user) => {
+      }, {
+      tableName: 'User',
+      freezeTableName: true,
+      hooks: {      beforeCreate: async (user) => {
         if (user.password) {
           user.password = await bcrypt.hash(user.password, 10);
         }

@@ -41,6 +41,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.TEXT,
       allowNull: true
     }
+  }, {
+    tableName: 'SalesOrder',
+    freezeTableName: true
   });
   
   return SalesOrder;

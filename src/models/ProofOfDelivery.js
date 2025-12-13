@@ -27,6 +27,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.DATE,
       defaultValue: DataTypes.NOW
     }
+  }, {
+    tableName: 'ProofOfDelivery',
+    freezeTableName: true
   });
   
   return ProofOfDelivery;

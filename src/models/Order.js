@@ -54,6 +54,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.DATE,
       allowNull: true
     }
+  }, {
+    tableName: 'Order',
+    freezeTableName: true
   });
   
   return Order;

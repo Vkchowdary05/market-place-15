@@ -33,6 +33,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.BOOLEAN,
       defaultValue: true
     }
+  }, {
+    tableName: 'Product',
+    freezeTableName: true
   });
   
   return Product;

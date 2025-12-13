@@ -25,6 +25,9 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.ENUM('pending', 'accepted', 'rejected'),
       defaultValue: 'pending'
     }
+  }, {
+    tableName: 'OrderItem',
+    freezeTableName: true
   });
   
   return OrderItem;
